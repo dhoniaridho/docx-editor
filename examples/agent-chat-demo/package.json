@@ -12,7 +12,7 @@
     "@eigenpal/docx-core": "workspace:*",
     "@eigenpal/docx-editor-agents": "workspace:*",
     "@eigenpal/docx-js-editor": "workspace:*",
-    "ai": "^6.0.169",
+    "ai": "^7.0.40",
     "next": "^16.2.4",
     "react": "^19.0.0",
     "react-dom": "^19.0.0"

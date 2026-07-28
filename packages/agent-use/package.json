@@ -73,7 +73,7 @@
     }
   },
   "devDependencies": {
-    "ai": "^6.0.169"
+    "ai": "^7.0.40"
   },
   "files": [
     "dist",
