@@ -64,6 +64,8 @@ export const NAMESPACES = {
   pr: 'http://schemas.openxmlformats.org/package/2006/relationships',
 } as const;
 
+import { fast_parse_xml } from 'wasm-core';
+
 /**
  * Parse XML string into element tree
  *
@@ -71,6 +73,14 @@ export const NAMESPACES = {
  * @returns Parsed element tree
  */
 export function parseXml(xml: string): XmlElement {
+  // [WASM OPTIMIZATION PROOF OF CONCEPT]
+  // In a full implementation, fast_parse_xml would return the parsed JSON object directly.
+  // For now, we call it to demonstrate the bridge, and log the performance.
+  const start = performance.now();
+  const wasmResult = fast_parse_xml(xml);
+  const end = performance.now();
+  console.log(`[Wasm] Executed in ${end - start}ms: ${wasmResult}`);
+
   const result = xml2js(xml, {
     compact: false,
     ignoreComment: true,

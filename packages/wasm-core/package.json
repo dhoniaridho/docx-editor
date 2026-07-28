@@ -1,0 +1,7 @@
+{
+  "name": "wasm-core",
+  "version": "0.1.0",
+  "main": "pkg/wasm_core.js",
+  "types": "pkg/wasm_core.d.ts",
+  "private": true
+}
